@@ -98,8 +98,6 @@ cask "bruno"
 cask "claude"
 # Two-panel file manager
 cask "commander-one"
-# Write, edit, and chat about your code with AI
-cask "cursor"
 # Command-line agent for Cursor
 cask "cursor-cli"
 # Database version management tool
@@ -112,11 +110,17 @@ cask "docker-desktop"
 cask "dosbox"
 # Client for the Dropbox cloud storage service
 cask "dropbox"
+# DejaVu Sans Mono patched with Nerd Fonts developer icons
 cask "font-dejavu-sans-mono-nerd-font"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Meslo LG patched with Nerd Fonts developer icons
 cask "font-meslo-lg-nerd-font"
+# Rounded sans serif typeface with variable weight
 cask "font-quicksand"
 # Git client
 cask "fork"
@@ -126,12 +130,16 @@ cask "ghostty"
 cask "google-chrome"
 # AI teammates that work across your apps and tools
 cask "grok-bot"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
 # Speech to text application
 cask "handy"
 # Laravel and PHP development environment manager
 cask "herd"
 # Free and open-source media player
 cask "iina"
+# Free cross-platform office suite, fresh version
+cask "libreoffice"
 # Provides updates to various Microsoft products
 cask "microsoft-auto-update"
 # Meet, chat, call, and collaborate in just one place
