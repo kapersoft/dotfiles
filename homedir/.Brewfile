@@ -172,6 +172,8 @@ cask "tableplus"
 cask "teamviewer"
 # Messaging app with a focus on speed and security
 cask "telegram"
+# Web browser
+cask "thebrowsercompany-dia"
 # Tinker tool for PHP and Laravel developers
 cask "tinkerwell"
 # Open-source BitTorrent client
